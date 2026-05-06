@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top AI Tools Cho Người Việt — Review Thực Chiến | AnhxAI Lab</title>
+  <meta name="description" content="Review thực tế 10+ AI tools tốt nhất cho freelancer, designer, content creator Việt Nam. Tiết kiệm 10+ giờ/tuần. Nhận ngay bộ công cụ AI miễn phí." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Top AI Tools Cho Người Việt — Review Thực Chiến" />
+  <meta property="og:description" content="Review thực tế, demo tiếng Việt, khuyến nghị dứt khoát. Không lý thuyết, không quảng cáo suông." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts — Be Vietnam Pro (tối ưu tiếng Việt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== CSS VARIABLES ===== */
+    :root {
+      --primary: #6C63FF;
+      --primary-dark: #5147e0;
+      --primary-light: #8B85FF;
+      --accent: #00D4AA;
+      --accent-dark: #00b890;
+      --dark: #0D0E1A;
+      --dark-2: #161728;
+      --dark-3: #1E2036;
+      --dark-card: #252740;
+      --text-primary: #F0F1FF;
+      --text-secondary: #9A9BC4;
+      --text-muted: #6B6C8E;
+      --border: #2E3055;
+      --star: #FFB800;
+      --danger: #FF5C6A;
+      --success: #00D4AA;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --shadow: 0 4px 24px rgba(108,99,255,0.15);
+      --shadow-card: 0 2px 16px rgba(0,0,0,0.3);
+    }
+
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: var(--dark);
+      color: var(--text-primary);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: var(--primary-light); text-decoration: none; }
+    a:hover { color: var(--primary); }
+
+    /* ===== UTILITY ===== */
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .container--wide { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .badge {
+      display: inline-block;
+      background: rgba(108,99,255,0.18);
+      color: var(--primary-light);
+      border: 1px solid rgba(108,99,255,0.35);
+      border-radius: 100px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .badge--accent {
+      background: rgba(0,212,170,0.15);
+      color: var(--accent);
+      border-color: rgba(0,212,170,0.35);
+    }
+    .highlight { color: var(--primary-light); }
+    .highlight--accent { color: var(--accent); }
+    .section-label {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--primary-light);
+      margin-bottom: 12px;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: none;
+      text-align: center;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(108,99,255,0.4);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(108,99,255,0.5);
+      color: #fff;
+    }
+    .btn-accent {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(0,212,170,0.35);
+    }
+    .btn-accent:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(0,212,170,0.5);
+      color: #fff;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary-light);
+    }
+    .btn-outline:hover {
+      background: rgba(108,99,255,0.12);
+      color: var(--primary-light);
+    }
+    .btn-lg { padding: 18px 40px; font-size: 17px; border-radius: 14px; }
+    .btn-full { width: 100%; }
+
+    /* ===== ANNOUNCEMENT BAR ===== */
+    .announcement-bar {
+      background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .announcement-bar a { color: #fff; text-decoration: underline; }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      background: rgba(13,14,26,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .navbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .navbar__logo {
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--text-primary);
+      letter-spacing: -0.5px;
+    }
+    .navbar__logo span { color: var(--primary-light); }
+    .navbar__cta { display: none; }
+    @media (min-width: 640px) { .navbar__cta { display: inline-block; } }
+
+    /* ===== HERO ===== */
+    .hero {
+      padding: 72px 0 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(108,99,255,0.12) 0%, transparent 70%);
+      top: -200px; left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .hero__badge { margin-bottom: 20px; }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+    .hero__sub {
+      font-size: clamp(16px, 2.5vw, 19px);
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin: 0 auto 32px;
+      line-height: 1.6;
+    }
+    .hero__cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+    @media (min-width: 500px) {
+      .hero__cta-group { flex-direction: row; justify-content: center; }
+    }
+    .hero__trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+      margin-top: 16px;
+    }
+    .hero__trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .hero__trust-item .icon { color: var(--accent); font-size: 16px; }
+
+    /* ===== PAIN SECTION ===== */
+    .pain {
+      background: var(--dark-2);
+      padding: 64px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .pain h2 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 40px;
+      line-height: 1.3;
+    }
+    .pain__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 640px) { .pain__grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .pain__grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .pain__card {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .pain__icon { font-size: 28px; margin-bottom: 12px; }
+    .pain__card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .pain__card p { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
+
+    /* ===== LEAD MAGNET ===== */
+    .lead-magnet {
+      padding: 72px 0;
+      position: relative;
+    }
+    .lead-magnet__box {
+      background: linear-gradient(135deg, var(--dark-3) 0%, rgba(108,99,255,0.08) 100%);
+      border: 1px solid rgba(108,99,255,0.3);
+      border-radius: var(--radius-lg);
+      padding: clamp(32px, 5vw, 56px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .lead-magnet__box::before {
+      content: '';
+      position: absolute;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(108,99,255,0.08) 0%, transparent 70%);
+      bottom: -200px; right: -100px;
+      pointer-events: none;
+    }
+    .lead-magnet__tag {
+      display: inline-block;
+      background: rgba(0,212,170,0.15);
+      color: var(--accent);
+      border: 1px solid rgba(0,212,170,0.3);
+      border-radius: 100px;
+      padding: 4px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+    .lead-magnet h2 {
+      font-size: clamp(22px, 4vw, 36px);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .lead-magnet__sub {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 520px;
+      margin: 0 auto 32px;
+    }
+    .lead-magnet__list {
+      list-style: none;
+      display: inline-block;
+      text-align: left;
+      margin-bottom: 32px;
+    }
+    .lead-magnet__list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      padding: 6px 0;
+    }
+    .lead-magnet__list li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: 700;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+    .lead-magnet__form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+    @media (min-width: 520px) {
+      .lead-magnet__form { flex-direction: row; }
+      .lead-magnet__form input { flex: 1; }
+    }
+    .lead-magnet__form input {
+      padding: 14px 18px;
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text-primary);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .lead-magnet__form input:focus { border-color: var(--primary); }
+    .lead-magnet__form input::placeholder { color: var(--text-muted); }
+    .lead-magnet__note {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+
+    /* ===== TOOLS SECTION ===== */
+    .tools {
+      padding: 72px 0;
+      background: var(--dark-2);
+      border-top: 1px solid var(--border);
+    }
+    .tools__header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    .tools__header h2 {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+    .tools__header p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 540px;
+      margin: 0 auto;
+    }
+
+    /* Filter tabs */
+    .tools__filter {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+    .filter-btn {
+      padding: 7px 16px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      transition: all 0.2s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: rgba(108,99,255,0.15);
+      border-color: var(--primary);
+      color: var(--primary-light);
+    }
+
+    /* Tool cards */
+    .tools__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 700px) { .tools__grid { grid-template-columns: 1fr 1fr; } }
+
+    .tool-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      transition: border-color 0.2s, transform 0.2s;
+      position: relative;
+    }
+    .tool-card:hover {
+      border-color: rgba(108,99,255,0.5);
+      transform: translateY(-2px);
+    }
+    .tool-card--featured {
+      border-color: rgba(108,99,255,0.5);
+      background: linear-gradient(135deg, var(--dark-card) 0%, rgba(108,99,255,0.05) 100%);
+    }
+    .tool-card__badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 100px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .tool-card__top {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .tool-card__logo {
+      width: 48px; height: 48px;
+      border-radius: 10px;
+      background: var(--dark-3);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+    .tool-card__info { flex: 1; }
+    .tool-card__name {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .tool-card__category {
+      font-size: 12px;
+      color: var(--primary-light);
+      font-weight: 600;
+    }
+    .tool-card__stars {
+      display: flex;
+      gap: 2px;
+      margin: 8px 0 4px;
+    }
+    .star { color: var(--star); font-size: 14px; }
+    .star--empty { color: var(--border); }
+    .tool-card__rating-text {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .tool-card__desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .tool-card__pros-cons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .pros-cons__block { font-size: 13px; }
+    .pros-cons__title {
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .pros-cons__title--pro { color: var(--accent); }
+    .pros-cons__title--con { color: #FF8C69; }
+    .pros-cons__list { list-style: none; }
+    .pros-cons__list li {
+      padding: 2px 0;
+      color: var(--text-secondary);
+      display: flex;
+      gap: 6px;
+    }
+    .pros-cons__list li::before { flex-shrink: 0; }
+    .pros-list li::before { content: '+'; color: var(--accent); font-weight: 700; }
+    .cons-list li::before { content: '−'; color: #FF8C69; font-weight: 700; }
+    .tool-card__divider {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 16px 0;
+    }
+    .tool-card__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .tool-card__price {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    .tool-card__price strong {
+      color: var(--text-primary);
+      font-size: 15px;
+    }
+    .tool-card__commission {
+      font-size: 12px;
+      background: rgba(0,212,170,0.12);
+      color: var(--accent);
+      border: 1px solid rgba(0,212,170,0.25);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-weight: 700;
+    }
+    .tool-card__cta {
+      display: inline-block;
+      padding: 10px 20px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.2s;
+      width: 100%;
+      text-align: center;
+      margin-top: 10px;
+    }
+    .tool-card__cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(108,99,255,0.4);
+      color: #fff;
+    }
+    .tool-card__verdict {
+      background: rgba(108,99,255,0.08);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin: 12px 0;
+      font-style: italic;
+    }
+
+    /* ===== COMPARISON TABLE ===== */
+    .comparison {
+      padding: 72px 0;
+    }
+    .comparison h2 {
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .comparison__sub {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin-bottom: 40px;
+    }
+    .table-wrapper { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .comparison-table thead th {
+      background: var(--dark-3);
+      padding: 14px 16px;
+      text-align: left;
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-secondary);
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+    .comparison-table thead th:first-child { border-radius: 8px 0 0 0; }
+    .comparison-table thead th:last-child { border-radius: 0 8px 0 0; }
+    .comparison-table tbody td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+    .comparison-table tbody tr { background: var(--dark-card); }
+    .comparison-table tbody tr:hover { background: var(--dark-3); }
+    .comparison-table tbody tr.row--featured {
+      background: linear-gradient(90deg, rgba(108,99,255,0.08), transparent);
+    }
+    .comparison-table .tool-name { font-weight: 700; color: var(--text-primary); }
+    .comparison-table .tool-cat { font-size: 12px; color: var(--text-muted); }
+    .check { color: var(--accent); font-weight: 700; }
+    .cross { color: var(--danger); }
+    .neutral { color: var(--text-muted); }
+    .score-chip {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .score--high { background: rgba(0,212,170,0.15); color: var(--accent); }
+    .score--mid { background: rgba(255,184,0,0.15); color: var(--star); }
+    .score--low { background: rgba(255,92,106,0.15); color: var(--danger); }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials {
+      padding: 72px 0;
+      background: var(--dark-2);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .testimonials__header { text-align: center; margin-bottom: 48px; }
+    .testimonials__header h2 {
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .testimonials__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 640px) { .testimonials__grid { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 900px) { .testimonials__grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .testimonial-card {
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .testimonial-card__quote {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+    .testimonial-card__quote::before {
+      content: '"';
+      font-size: 28px;
+      color: var(--primary);
+      line-height: 0;
+      vertical-align: -12px;
+      margin-right: 4px;
+    }
+    .testimonial-card__author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testimonial-card__avatar {
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .testimonial-card__name { font-weight: 700; font-size: 14px; }
+    .testimonial-card__role { font-size: 12px; color: var(--text-muted); }
+
+    /* ===== FAQ ===== */
+    .faq { padding: 72px 0; }
+    .faq__header { text-align: center; margin-bottom: 48px; }
+    .faq__header h2 {
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 800;
+    }
+    .faq__list { max-width: 720px; margin: 0 auto; }
+    .faq__item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .faq__question {
+      width: 100%;
+      background: var(--dark-card);
+      border: none;
+      padding: 18px 20px;
+      text-align: left;
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .faq__question:hover { background: var(--dark-3); }
+    .faq__chevron { font-size: 18px; color: var(--primary); transition: transform 0.25s; flex-shrink: 0; }
+    .faq__item.open .faq__chevron { transform: rotate(180deg); }
+    .faq__answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      background: var(--dark-3);
+    }
+    .faq__item.open .faq__answer { max-height: 400px; }
+    .faq__answer-inner {
+      padding: 16px 20px 20px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* ===== FINAL CTA ===== */
+    .final-cta {
+      padding: 80px 0;
+      background: linear-gradient(135deg, var(--dark-3), rgba(108,99,255,0.05));
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    .final-cta h2 {
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .final-cta p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 500px;
+      margin: 0 auto 36px;
+    }
+    .final-cta__form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 460px;
+      margin: 0 auto 16px;
+    }
+    @media (min-width: 520px) {
+      .final-cta__form { flex-direction: row; }
+      .final-cta__form input { flex: 1; }
+    }
+    .final-cta__form input {
+      padding: 15px 18px;
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text-primary);
+      font-family: 'Be Vietnam Pro', sans-serif;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .final-cta__form input:focus { border-color: var(--primary); }
+    .final-cta__form input::placeholder { color: var(--text-muted); }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--dark);
+      border-top: 1px solid var(--border);
+      padding: 40px 0 24px;
+    }
+    .footer__inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    @media (min-width: 640px) { .footer__inner { grid-template-columns: 2fr 1fr 1fr; } }
+    .footer__brand-name {
+      font-weight: 800;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .footer__brand-name span { color: var(--primary-light); }
+    .footer__brand-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 16px;
+    }
+    .footer__social {
+      display: flex;
+      gap: 12px;
+    }
+    .footer__social-link {
+      width: 36px; height: 36px;
+      border-radius: 8px;
+      background: var(--dark-card);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      text-decoration: none;
+      transition: border-color 0.2s;
+    }
+    .footer__social-link:hover { border-color: var(--primary); }
+    .footer__col-title {
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+    .footer__links { list-style: none; }
+    .footer__links li { margin-bottom: 8px; }
+    .footer__links a {
+      font-size: 14px;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+    .footer__links a:hover { color: var(--text-primary); }
+    .footer__bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      text-align: center;
+    }
+    @media (min-width: 640px) {
+      .footer__bottom { flex-direction: row; justify-content: space-between; }
+    }
+    .footer__bottom p { font-size: 13px; color: var(--text-muted); }
+    .footer__disclaimer {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      padding: 16px 20px;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* ===== STICKY MOBILE CTA ===== */
+    .sticky-cta {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0; right: 0;
+      background: var(--dark-2);
+      border-top: 1px solid var(--border);
+      padding: 12px 20px;
+      z-index: 50;
+    }
+    @media (max-width: 639px) { .sticky-cta { display: flex; align-items: center; justify-content: center; } }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-up { animation: fadeUp 0.5s ease forwards; }
+    .delay-1 { animation-delay: 0.1s; opacity: 0; }
+    .delay-2 { animation-delay: 0.2s; opacity: 0; }
+    .delay-3 { animation-delay: 0.3s; opacity: 0; }
+
+    /* ===== SCROLL TO TOP ===== */
+    .scroll-top {
+      position: fixed;
+      bottom: 70px;
+      right: 20px;
+      width: 40px; height: 40px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 18px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 40;
+      box-shadow: var(--shadow);
+      transition: opacity 0.2s;
+    }
+    .scroll-top.visible { display: flex; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    🎁 Nhận miễn phí "Bộ 10 AI Tools Tốt Nhất Cho Người Việt 2026" — <a href="#lead-magnet">Lấy ngay bên dưới ↓</a>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar__inner">
+      <div class="navbar__logo">AnhxAI<span>Lab</span></div>
+      <a href="#lead-magnet" class="btn btn-accent navbar__cta" style="padding:9px 18px;font-size:13px;">
+        Nhận tài liệu miễn phí
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero fade-up">
+    <div class="container">
+      <div class="hero__badge">
+        <span class="badge">Review thực chiến · Demo tiếng Việt · 2026</span>
+      </div>
+      <h1>
+        AI Tools Tốt Nhất Cho Người Việt —<br />
+        <span class="highlight">Đã Test Thực Tế, Không Quảng Cáo Suông</span>
+      </h1>
+      <p class="hero__sub">
+        Từ content creator đến designer, freelancer đến agency — tìm đúng công cụ AI phù hợp, tiết kiệm 10+ giờ mỗi tuần mà không cần mò mẫm hàng trăm tool.
+      </p>
+      <div class="hero__cta-group delay-1">
+        <a href="#lead-magnet" class="btn btn-accent btn-lg">
+          📥 Lấy bộ tài liệu miễn phí
+        </a>
+        <a href="#tools" class="btn btn-outline btn-lg">
+          Xem review tool ngay
+        </a>
+      </div>
+      <div class="hero__trust delay-2">
+        <div class="hero__trust-item">
+          <span class="icon">✓</span>
+          <span>Đã test 20+ tools thực tế</span>
+        </div>
+        <div class="hero__trust-item">
+          <span class="icon">✓</span>
+          <span>Phù hợp thị trường Việt Nam</span>
+        </div>
+        <div class="hero__trust-item">
+          <span class="icon">✓</span>
+          <span>Cập nhật hàng tháng</span>
+        </div>
+        <div class="hero__trust-item">
+          <span class="icon">✓</span>
+          <span>Không PR, không nhận tiền quảng cáo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIN SECTION -->
+  <section class="pain">
+    <div class="container">
+      <h2>Bạn có đang gặp những vấn đề này không?</h2>
+      <div class="pain__grid">
+        <div class="pain__card">
+          <div class="pain__icon">😵</div>
+          <h3>Không biết tool nào thực sự xứng tiền</h3>
+          <p>Hàng trăm AI tool ra mắt mỗi tháng, review nước ngoài không áp dụng được cho thị trường VN, thử sai mất tiền mất thời gian.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon">⏳</div>
+          <h3>Mất quá nhiều giờ làm công việc lặp lại</h3>
+          <p>Viết caption, thiết kế banner, báo cáo, gửi email — những việc AI có thể làm trong 5 phút nhưng bạn vẫn đang làm 2–3 giờ mỗi ngày.</p>
+        </div>
+        <div class="pain__card">
+          <div class="pain__icon">💸</div>
+          <h3>Đăng ký tool rồi bỏ không dùng</h3>
+          <p>Mỗi tháng trả subscription nhưng không biết khai thác đúng cách — tool đắt tiền nhưng chỉ dùng được 10% tính năng.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD MAGNET -->
+  <section class="lead-magnet" id="lead-magnet">
+    <div class="container">
+      <div class="lead-magnet__box">
+        <div class="lead-magnet__tag">🎁 Miễn phí 100%</div>
+        <h2>
+          Nhận Ngay: <span class="highlight">"Bộ 10 AI Tools Tốt Nhất<br />Cho Người Việt Nam 2026"</span>
+        </h2>
+        <p class="lead-magnet__sub">
+          PDF 25 trang — review chi tiết, so sánh giá, hướng dẫn bắt đầu và link đăng ký ưu đãi cho từng tool.
+        </p>
+        <ul class="lead-magnet__list">
+          <li>Top 10 AI tools được test thực tế cho thị trường VN</li>
+          <li>So sánh bản miễn phí vs bản trả phí — cái nào đáng nâng cấp?</li>
+          <li>Checklist setup tool trong 15 phút — bắt đầu dùng ngay</li>
+          <li>Stack công cụ AI dưới 500.000đ/tháng cho freelancer</li>
+          <li>Link đăng ký ưu đãi độc quyền (tiết kiệm thêm 20–30%)</li>
+        </ul>
+        <form class="lead-magnet__form" onsubmit="handleFormSubmit(event, 'hero-form')">
+          <input type="email" id="hero-email" placeholder="Email của anh/chị..." required />
+          <button type="submit" class="btn btn-accent" style="white-space:nowrap;">
+            Gửi cho tôi miễn phí →
+          </button>
+        </form>
+        <p class="lead-magnet__note">🔒 Không spam. Hủy đăng ký bất kỳ lúc nào. Giao ngay vào email.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS REVIEW -->
+  <section class="tools" id="tools">
+    <div class="container--wide">
+      <div class="tools__header">
+        <div class="section-label">Review thực chiến</div>
+        <h2>Top AI Tools Được Khuyến Nghị</h2>
+        <p>Đánh giá dựa trên 90+ ngày sử dụng thực tế — không phải lý thuyết hay copy từ review nước ngoài.</p>
+      </div>
+
+      <div class="tools__filter">
+        <button class="filter-btn active" onclick="filterTools('all', this)">Tất cả</button>
+        <button class="filter-btn" onclick="filterTools('content', this)">✍️ Viết content</button>
+        <button class="filter-btn" onclick="filterTools('design', this)">🎨 Thiết kế</button>
+        <button class="filter-btn" onclick="filterTools('productivity', this)">⚡ Năng suất</button>
+        <button class="filter-btn" onclick="filterTools('marketing', this)">📊 Marketing</button>
+      </div>
+
+      <div class="tools__grid" id="tools-grid">
+
+        <!-- CARD 1: Canva -->
+        <div class="tool-card tool-card--featured" data-category="design">
+          <span class="tool-card__badge">⭐ Editor's Pick</span>
+          <div class="tool-card__top">
+            <div class="tool-card__logo">🎨</div>
+            <div class="tool-card__info">
+              <div class="tool-card__name">Canva Pro</div>
+              <div class="tool-card__category">Thiết kế AI</div>
+              <div class="tool-card__stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <div class="tool-card__rating-text">5.0 / 5.0 — Phù hợp người Việt nhất</div>
+            </div>
+          </div>
+          <p class="tool-card__desc">Thiết kế mọi thứ từ thumbnail, banner, social post đến slide thuyết trình bằng AI. Magic Write, Background Remover, Text to Image đều hoạt động tốt với nội dung tiếng Việt.</p>
+          <div class="tool-card__pros-cons">
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--pro">Ưu điểm</div>
+              <ul class="pros-cons__list pros-list">
+                <li>Dễ dùng, có app mobile</li>
+                <li>Template VN phong phú</li>
+                <li>AI xóa background siêu nét</li>
+              </ul>
+            </div>
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--con">Hạn chế</div>
+              <ul class="pros-cons__list cons-list">
+                <li>Tạo ảnh AI còn yếu</li>
+                <li>Xuất PDF in có giới hạn</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tool-card__verdict">
+            💡 Khuyến nghị: Dùng ngay bản miễn phí, nâng lên Pro khi cần Brand Kit và nhiều template premium hơn.
+          </div>
+          <hr class="tool-card__divider" />
+          <div class="tool-card__footer">
+            <div>
+              <div class="tool-card__price">Từ <strong>149.000đ/tháng</strong></div>
+              <span class="tool-card__commission">Hoa hồng: $36/sale</span>
+            </div>
+          </div>
+          <a href="https://www.canva.com/affiliates/" target="_blank" rel="nofollow noopener" class="tool-card__cta">
+            Dùng thử miễn phí → Đăng ký Canva
+          </a>
+        </div>
+
+        <!-- CARD 2: ChatGPT / OpenAI -->
+        <div class="tool-card" data-category="content">
+          <div class="tool-card__top">
+            <div class="tool-card__logo">🤖</div>
+            <div class="tool-card__info">
+              <div class="tool-card__name">ChatGPT Plus</div>
+              <div class="tool-card__category">Viết content AI</div>
+              <div class="tool-card__stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <div class="tool-card__rating-text">4.9 / 5.0 — Không thể thiếu</div>
+            </div>
+          </div>
+          <p class="tool-card__desc">Viết caption, email, script video, phân tích dữ liệu, dịch thuật — ChatGPT-4o là nền tảng AI đa năng nhất hiện tại. Bản Plus cho kết quả vượt trội bản miễn phí.</p>
+          <div class="tool-card__pros-cons">
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--pro">Ưu điểm</div>
+              <ul class="pros-cons__list pros-list">
+                <li>Tiếng Việt rất tốt</li>
+                <li>Đa năng nhất thị trường</li>
+                <li>GPT-4o cực nhanh</li>
+              </ul>
+            </div>
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--con">Hạn chế</div>
+              <ul class="pros-cons__list cons-list">
+                <li>Giá $20/tháng (≈510k)</li>
+                <li>Đôi khi cần prompt kỹ</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tool-card__verdict">
+            💡 Khuyến nghị: Bắt đầu bản miễn phí. Nâng Plus nếu dùng nhiều hơn 2 giờ/ngày — tiết kiệm được vài triệu công làm lại.
+          </div>
+          <hr class="tool-card__divider" />
+          <div class="tool-card__footer">
+            <div>
+              <div class="tool-card__price">Từ <strong>Miễn phí</strong> / Plus $20/tháng</div>
+              <span class="tool-card__commission">Hoa hồng: Qua API partnership</span>
+            </div>
+          </div>
+          <a href="https://chatgpt.com" target="_blank" rel="nofollow noopener" class="tool-card__cta">
+            Dùng thử miễn phí → ChatGPT
+          </a>
+        </div>
+
+        <!-- CARD 3: SEMrush -->
+        <div class="tool-card" data-category="marketing">
+          <div class="tool-card__top">
+            <div class="tool-card__logo">📊</div>
+            <div class="tool-card__info">
+              <div class="tool-card__name">SEMrush</div>
+              <div class="tool-card__category">SEO & Marketing AI</div>
+              <div class="tool-card__stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star star--empty">★</span>
+              </div>
+              <div class="tool-card__rating-text">4.2 / 5.0 — Tốt nhất cho agency</div>
+            </div>
+          </div>
+          <p class="tool-card__desc">Nghiên cứu keyword, phân tích đối thủ, kiểm tra backlink, theo dõi ranking — SEMrush là bộ công cụ SEO toàn diện nhất. Dữ liệu thị trường VN khá đầy đủ.</p>
+          <div class="tool-card__pros-cons">
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--pro">Ưu điểm</div>
+              <ul class="pros-cons__list pros-list">
+                <li>Dữ liệu VN chính xác</li>
+                <li>Phân tích đối thủ sâu</li>
+                <li>Hoa hồng affiliate cao</li>
+              </ul>
+            </div>
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--con">Hạn chế</div>
+              <ul class="pros-cons__list cons-list">
+                <li>Giá cao: $129+/tháng</li>
+                <li>Cần thời gian học dùng</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tool-card__verdict">
+            💡 Khuyến nghị: Dùng bản trial 7 ngày để test. Phù hợp nhất cho agency và người làm SEO chuyên nghiệp.
+          </div>
+          <hr class="tool-card__divider" />
+          <div class="tool-card__footer">
+            <div>
+              <div class="tool-card__price">Từ <strong>$129/tháng</strong></div>
+              <span class="tool-card__commission">Hoa hồng: 40% recurring</span>
+            </div>
+          </div>
+          <a href="https://www.semrush.com/partner/" target="_blank" rel="nofollow noopener" class="tool-card__cta">
+            Dùng thử 7 ngày miễn phí → SEMrush
+          </a>
+        </div>
+
+        <!-- CARD 4: Notion -->
+        <div class="tool-card" data-category="productivity">
+          <div class="tool-card__top">
+            <div class="tool-card__logo">📝</div>
+            <div class="tool-card__info">
+              <div class="tool-card__name">Notion AI</div>
+              <div class="tool-card__category">Năng suất & Quản lý</div>
+              <div class="tool-card__stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <div class="tool-card__rating-text">4.8 / 5.0 — Tốt nhất cho freelancer</div>
+            </div>
+          </div>
+          <p class="tool-card__desc">Workspace quản lý toàn bộ công việc, dự án, ghi chú — kết hợp với AI để tóm tắt, viết, phân tích dữ liệu ngay trong trang làm việc. Affiliate commission cực hấp dẫn.</p>
+          <div class="tool-card__pros-cons">
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--pro">Ưu điểm</div>
+              <ul class="pros-cons__list pros-list">
+                <li>Bản miễn phí rất đủ dùng</li>
+                <li>AI tích hợp mượt mà</li>
+                <li>Template cộng đồng VN có</li>
+              </ul>
+            </div>
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--con">Hạn chế</div>
+              <ul class="pros-cons__list cons-list">
+                <li>Offline khá hạn chế</li>
+                <li>Mobile app còn chậm</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tool-card__verdict">
+            💡 Khuyến nghị: Bắt đầu miễn phí, nâng Plus ($10/tháng) khi cần AI không giới hạn. Affiliate 50% năm đầu là mức tốt nhất thị trường.
+          </div>
+          <hr class="tool-card__divider" />
+          <div class="tool-card__footer">
+            <div>
+              <div class="tool-card__price">Từ <strong>Miễn phí</strong> / Plus $10/tháng</div>
+              <span class="tool-card__commission">Hoa hồng: 50% năm đầu</span>
+            </div>
+          </div>
+          <a href="https://www.notion.so/affiliates" target="_blank" rel="nofollow noopener" class="tool-card__cta">
+            Dùng thử miễn phí → Notion
+          </a>
+        </div>
+
+        <!-- CARD 5: Writesonic -->
+        <div class="tool-card" data-category="content">
+          <div class="tool-card__top">
+            <div class="tool-card__logo">✍️</div>
+            <div class="tool-card__info">
+              <div class="tool-card__name">Writesonic</div>
+              <div class="tool-card__category">AI Writing Tool</div>
+              <div class="tool-card__stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star star--empty">★</span>
+              </div>
+              <div class="tool-card__rating-text">4.0 / 5.0 — Tốt nhất cho blog & SEO</div>
+            </div>
+          </div>
+          <p class="tool-card__desc">Viết bài blog, landing page, quảng cáo Facebook/Google bằng AI. Tích hợp SurferSEO để tối ưu SEO ngay trong lúc viết. Tiếng Việt ổn ở mức khá.</p>
+          <div class="tool-card__pros-cons">
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--pro">Ưu điểm</div>
+              <ul class="pros-cons__list pros-list">
+                <li>Template đa dạng</li>
+                <li>Tích hợp SEO</li>
+                <li>Giá hợp lý hơn Jasper</li>
+              </ul>
+            </div>
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--con">Hạn chế</div>
+              <ul class="pros-cons__list cons-list">
+                <li>Tiếng Việt đôi khi sai</li>
+                <li>Cần chỉnh sửa nhiều</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tool-card__verdict">
+            💡 Khuyến nghị: Tốt cho viết nội dung tiếng Anh. Tiếng Việt dùng được nhưng cần post-edit kỹ hơn ChatGPT.
+          </div>
+          <hr class="tool-card__divider" />
+          <div class="tool-card__footer">
+            <div>
+              <div class="tool-card__price">Từ <strong>$16/tháng</strong></div>
+              <span class="tool-card__commission">Hoa hồng: 30% recurring</span>
+            </div>
+          </div>
+          <a href="https://writesonic.com/affiliate" target="_blank" rel="nofollow noopener" class="tool-card__cta">
+            Dùng thử miễn phí → Writesonic
+          </a>
+        </div>
+
+        <!-- CARD 6: Beehiiv -->
+        <div class="tool-card" data-category="marketing">
+          <div class="tool-card__top">
+            <div class="tool-card__logo">🐝</div>
+            <div class="tool-card__info">
+              <div class="tool-card__name">Beehiiv</div>
+              <div class="tool-card__category">Newsletter & Email AI</div>
+              <div class="tool-card__stars">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <div class="tool-card__rating-text">4.7 / 5.0 — Tốt nhất để build audience</div>
+            </div>
+          </div>
+          <p class="tool-card__desc">Nền tảng newsletter với AI hỗ trợ viết, phân tích và monetize. Bản Scale cho phép kiếm tiền trực tiếp từ newsletter subscriber — model phù hợp với kênh review AI tools.</p>
+          <div class="tool-card__pros-cons">
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--pro">Ưu điểm</div>
+              <ul class="pros-cons__list pros-list">
+                <li>Bản miễn phí: 2.500 sub</li>
+                <li>Analytics chi tiết</li>
+                <li>Affiliate 50% year 1</li>
+              </ul>
+            </div>
+            <div class="pros-cons__block">
+              <div class="pros-cons__title pros-cons__title--con">Hạn chế</div>
+              <ul class="pros-cons__list cons-list">
+                <li>Chưa có giao diện tiếng Việt</li>
+                <li>Cần audience EN nhiều hơn</li>
+              </ul>
+            </div>
+          </div>
+          <div class="tool-card__verdict">
+            💡 Khuyến nghị: Dùng để build email list kênh review AI. Miễn phí đến 2.500 người — bắt đầu ngay hôm nay.
+          </div>
+          <hr class="tool-card__divider" />
+          <div class="tool-card__footer">
+            <div>
+              <div class="tool-card__price">Từ <strong>Miễn phí</strong> / Scale $42/tháng</div>
+              <span class="tool-card__commission">Hoa hồng: 50% năm đầu</span>
+            </div>
+          </div>
+          <a href="https://www.beehiiv.com/partner" target="_blank" rel="nofollow noopener" class="tool-card__cta">
+            Dùng thử miễn phí → Beehiiv
+          </a>
+        </div>
+
+      </div><!-- /tools__grid -->
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE -->
+  <section class="comparison">
+    <div class="container--wide">
+      <h2>So Sánh Nhanh — Top 6 AI Tools</h2>
+      <p class="comparison__sub">Tổng hợp để anh/chị đưa ra quyết định nhanh hơn</p>
+      <div class="table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Giá bắt đầu</th>
+              <th>Tiếng Việt</th>
+              <th>Bản miễn phí</th>
+              <th>Phù hợp</th>
+              <th>Điểm tổng</th>
+              <th>Hoa hồng AF</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row--featured">
+              <td>
+                <div class="tool-name">🎨 Canva Pro</div>
+                <div class="tool-cat">Thiết kế</div>
+              </td>
+              <td>149.000đ/th</td>
+              <td class="check">✓ Tốt</td>
+              <td class="check">✓ Có</td>
+              <td>Mọi người</td>
+              <td><span class="score-chip score--high">95/100</span></td>
+              <td>$36/sale</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="tool-name">🤖 ChatGPT Plus</div>
+                <div class="tool-cat">Viết content</div>
+              </td>
+              <td>~510.000đ/th</td>
+              <td class="check">✓ Rất tốt</td>
+              <td class="check">✓ Có</td>
+              <td>Mọi người</td>
+              <td><span class="score-chip score--high">93/100</span></td>
+              <td>API partner</td>
+            </tr>
+            <tr class="row--featured">
+              <td>
+                <div class="tool-name">📝 Notion AI</div>
+                <div class="tool-cat">Năng suất</div>
+              </td>
+              <td>Miễn phí</td>
+              <td class="neutral">~ Ổn</td>
+              <td class="check">✓ Có</td>
+              <td>Freelancer</td>
+              <td><span class="score-chip score--high">88/100</span></td>
+              <td>50% yr1</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="tool-name">🐝 Beehiiv</div>
+                <div class="tool-cat">Email AI</div>
+              </td>
+              <td>Miễn phí</td>
+              <td class="cross">✗ Chưa có</td>
+              <td class="check">✓ Có</td>
+              <td>Content creator</td>
+              <td><span class="score-chip score--high">85/100</span></td>
+              <td>50% yr1</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="tool-name">✍️ Writesonic</div>
+                <div class="tool-cat">Viết AI</div>
+              </td>
+              <td>$16/tháng</td>
+              <td class="neutral">~ Khá</td>
+              <td class="check">✓ Có</td>
+              <td>Blog, SEO</td>
+              <td><span class="score-chip score--mid">78/100</span></td>
+              <td>30% recurring</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="tool-name">📊 SEMrush</div>
+                <div class="tool-cat">SEO & Marketing</div>
+              </td>
+              <td>$129/tháng</td>
+              <td class="neutral">~ Ổn</td>
+              <td class="neutral">~ Trial 7 ngày</td>
+              <td>Agency, SEO pro</td>
+              <td><span class="score-chip score--mid">76/100</span></td>
+              <td>40% recurring</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials__header">
+        <div class="section-label">Phản hồi từ người dùng</div>
+        <h2>Người Việt Đang Dùng AI Tools Như Thế Nào</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <p class="testimonial-card__quote">
+            Nhờ review thực chiến của kênh mình mới biết Canva AI có tính năng Magic Write. Trước đó cứ dùng ChatGPT copy-paste sang Canva — mất gần 2x thời gian.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">M</div>
+            <div>
+              <div class="testimonial-card__name">Minh Anh</div>
+              <div class="testimonial-card__role">Content Creator · Hà Nội</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-card__quote">
+            Mình đã subscribe $49/tháng cho Jasper rồi bỏ sau 2 tháng vì không hiệu quả. Đọc review ở đây mới biết ChatGPT Plus làm được y chang mà rẻ hơn nhiều.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">L</div>
+            <div>
+              <div class="testimonial-card__name">Linh Phương</div>
+              <div class="testimonial-card__role">Freelance Designer · TP.HCM</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-card__quote">
+            Setup Notion AI theo hướng dẫn của kênh này cho team agency 5 người. Tiết kiệm ít nhất 3 giờ họp/tuần nhờ AI tóm tắt meeting tự động.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">T</div>
+            <div>
+              <div class="testimonial-card__name">Tuấn Khoa</div>
+              <div class="testimonial-card__role">Agency Owner · Đà Nẵng</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq__header">
+        <div class="section-label">Câu hỏi thường gặp</div>
+        <h2>Bạn đang thắc mắc?</h2>
+      </div>
+      <div class="faq__list">
+
+        <div class="faq__item" onclick="toggleFaq(this)">
+          <button class="faq__question">
+            Các review trên trang này có khách quan không?
+            <span class="faq__chevron">⌄</span>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              Tất cả review đều dựa trên trải nghiệm sử dụng thực tế ít nhất 30–90 ngày. Một số link trên trang là link affiliate — nếu anh/chị đăng ký qua link đó, mình nhận được hoa hồng nhỏ mà không ảnh hưởng đến giá của anh/chị. Điều này được minh bạch ở cuối trang. Mình không nhận tiền review theo yêu cầu từ nhà cung cấp.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" onclick="toggleFaq(this)">
+          <button class="faq__question">
+            Tôi là người hoàn toàn mới, nên bắt đầu với tool nào?
+            <span class="faq__chevron">⌄</span>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              Bắt đầu với ChatGPT (miễn phí) và Canva (miễn phí). Đây là 2 tool có đường học ngắn nhất, cộng đồng hỗ trợ tiếng Việt lớn nhất, và mang lại giá trị ngay từ ngày đầu tiên. Khi đã quen rồi, mở rộng sang Notion AI để quản lý công việc.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" onclick="toggleFaq(this)">
+          <button class="faq__question">
+            Tôi có thể dùng AI tools để kiếm tiền không? Kiếm bằng cách nào?
+            <span class="faq__chevron">⌄</span>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              Có ít nhất 3 cách: (1) Affiliate — giới thiệu tool cho người khác và nhận hoa hồng 20–50% recurring. (2) Dịch vụ — offer dịch vụ viết content, thiết kế, SEO có AI support với năng suất cao hơn và giá tốt hơn. (3) Sản phẩm số — dùng AI tạo ebook, template, khóa học và bán trên Gumroad, Tiki, Shopee. Bộ PDF miễn phí ở trên có hướng dẫn chi tiết 3 cách này.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" onclick="toggleFaq(this)">
+          <button class="faq__question">
+            Chi phí hàng tháng cho AI tools là bao nhiêu?
+            <span class="faq__chevron">⌄</span>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              Stack tối thiểu cho freelancer: Canva Free (0đ) + ChatGPT Free (0đ) + Notion Free (0đ) = 0đ/tháng để bắt đầu. Stack lý tưởng khi đã có thu nhập: Canva Pro (~149.000đ) + ChatGPT Plus (~510.000đ) + Notion Plus (~255.000đ) = khoảng 914.000đ/tháng. Tiết kiệm được 10–15 giờ làm việc — tính ra chưa đến 100.000đ/giờ.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" onclick="toggleFaq(this)">
+          <button class="faq__question">
+            Tôi nhận được gì sau khi điền email?
+            <span class="faq__chevron">⌄</span>
+          </button>
+          <div class="faq__answer">
+            <div class="faq__answer-inner">
+              Anh/chị nhận ngay PDF "Bộ 10 AI Tools Tốt Nhất Cho Người Việt 2026" giao vào email — bao gồm review chi tiết, so sánh giá thực tế, hướng dẫn setup từng tool và link đăng ký ưu đãi. Sau đó mình sẽ gửi newsletter 1–2 lần/tuần về AI tools mới, tip dùng AI hiệu quả. Hủy bất kỳ lúc nào, không spam.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <div class="section-label">Bắt đầu ngay hôm nay</div>
+      <h2>
+        Nhận Miễn Phí Bộ Tài Liệu<br />
+        <span class="highlight">AI Tools Cho Người Việt 2026</span>
+      </h2>
+      <p>PDF 25 trang — review thực chiến, so sánh giá, hướng dẫn setup và link đăng ký ưu đãi.</p>
+      <form class="final-cta__form" onsubmit="handleFormSubmit(event, 'footer-form')">
+        <input type="email" id="footer-email" placeholder="Email của anh/chị..." required />
+        <button type="submit" class="btn btn-accent" style="white-space:nowrap;">
+          Gửi cho tôi ngay →
+        </button>
+      </form>
+      <p style="font-size:12px;color:var(--text-muted);">🔒 Miễn phí · Không spam · Hủy bất kỳ lúc nào</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container--wide">
+      <div class="footer__inner">
+        <div>
+          <div class="footer__brand-name">AnhxAI<span>Lab</span></div>
+          <p class="footer__brand-desc">
+            Review AI tools thực chiến cho freelancer, designer và content creator Việt Nam. Không PR, không quảng cáo suông — chỉ trải nghiệm thật.
+          </p>
+          <div class="footer__social">
+            <a href="https://tiktok.com/@AnhxAILab" target="_blank" class="footer__social-link" title="TikTok">🎵</a>
+            <a href="#" class="footer__social-link" title="YouTube">▶️</a>
+            <a href="#" class="footer__social-link" title="Facebook">📘</a>
+            <a href="#" class="footer__social-link" title="Zalo">💬</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Công cụ</div>
+          <ul class="footer__links">
+            <li><a href="#tools">AI Viết content</a></li>
+            <li><a href="#tools">Thiết kế AI</a></li>
+            <li><a href="#tools">Năng suất</a></li>
+            <li><a href="#tools">SEO & Marketing</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer__col-title">Liên hệ</div>
+          <ul class="footer__links">
+            <li><a href="https://zalo.me/0848282114">Zalo: 0848282114</a></li>
+            <li><a href="mailto:AnhxAILab@gmail.com">Email: AnhxAILab@gmail.com</a></li>
+            <li><a href="https://tiktok.com/@AnhxAILab" target="_blank">TikTok: @AnhxAILab</a></li>
+            <li><a href="#lead-magnet">Tài liệu miễn phí</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__disclaimer">
+        ⚠️ <strong>Affiliate Disclosure:</strong> Trang web này chứa các link affiliate. Nếu anh/chị đăng ký sản phẩm qua link trên trang, chúng tôi có thể nhận được hoa hồng nhỏ mà không ảnh hưởng đến giá của anh/chị. Chúng tôi chỉ giới thiệu công cụ đã thực sự sử dụng và tin tưởng.
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 AnhxAI Lab. All rights reserved.</p>
+        <p>Cập nhật lần cuối: Tháng 5, 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CTA -->
+  <div class="sticky-cta">
+    <a href="#lead-magnet" class="btn btn-accent btn-full">
+      📥 Lấy bộ tài liệu AI miễn phí
+    </a>
+  </div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    // ===== FAQ TOGGLE =====
+    function toggleFaq(item) {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq__item.open').forEach(el => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ===== TOOL FILTER =====
+    function filterTools(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.tool-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // ===== FORM SUBMIT =====
+    function handleFormSubmit(event, formId) {
+      event.preventDefault();
+      const emailId = formId === 'hero-form' ? 'hero-email' : 'footer-email';
+      const email = document.getElementById(emailId).value;
+
+      // TODO: Thay bằng webhook thực (Beehiiv API, Mailchimp, Make.com, v.v.)
+      // fetch('https://your-webhook-url.com/subscribe', {
+      //   method: 'POST',
+      //   headers: {'Content-Type': 'application/json'},
+      //   body: JSON.stringify({ email: email, source: formId })
+      // });
+
+      const form = event.target;
+      form.innerHTML = '<p style="color:var(--accent);font-weight:700;font-size:16px;text-align:center;">✓ Cảm ơn! Kiểm tra email ngay — PDF đang trên đường đến 📬</p>';
+
+      console.log('Form submitted:', formId, email);
+    }
+
+    // ===== SCROLL TO TOP BUTTON =====
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 600) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+    });
+
+    // ===== SMOOTH ANCHOR SCROLL =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 70;
+          const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
